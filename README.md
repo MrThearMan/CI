@@ -68,7 +68,7 @@ on:
 
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
 ```
 
 Test pipelines use [nox](https://nox.thea.codes/en/stable/) to run the tests.
@@ -112,7 +112,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       python-version: '["3.11", "3.12", "3.13", "3.14"]'
 ```
@@ -128,7 +128,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       os: '["ubuntu-latest", "macos-latest", "windows-latest"]'
 ```
@@ -144,7 +144,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       env: '{"FOO": "bar"}'
 ```
@@ -160,7 +160,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       uv-version: "0.12.10"
 ```
@@ -178,7 +178,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       exclude: '[{"os": "none", "python-version": "none"}]'  # this ignores nothing
 ```
@@ -194,7 +194,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       submodules: false
 ```
@@ -211,7 +211,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       fetch-depth: 1
 ```
@@ -228,7 +228,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       coveralls: true
 ```
@@ -245,7 +245,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       coveralls-os: "ubuntu-latest"
 ```
@@ -261,7 +261,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       uv-cache-suffix: ""
 ```
@@ -279,7 +279,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       allow-prereleases: false
 ```
@@ -318,7 +318,7 @@ on:
 
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/docs.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/docs.yml@v0.6.3
 ```
 
 This job can take a number of inputs via the [with]-keyword.
@@ -334,7 +334,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/docs.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/docs.yml@v0.6.3
     with:
       uv-version: "0.12.10"
 ```
@@ -350,7 +350,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/docs.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/docs.yml@v0.6.3
     with:
       python-version: "3.14"
 ```
@@ -366,7 +366,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/docs.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/docs.yml@v0.6.3
     with:
       os: "ubuntu-latest"
 ```
@@ -382,7 +382,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/docs.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/docs.yml@v0.6.3
     with:
       env: '{"FOO": "bar"}'
 ```
@@ -398,7 +398,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       submodules: false
 ```
@@ -415,7 +415,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       fetch-depth: 1
 ```
@@ -431,7 +431,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       uv-cache-suffix: ""
 ```
@@ -460,7 +460,7 @@ on:
 
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/release.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/release.yml@v0.6.3
     secrets:
       pypi-token: ${{ secrets.PYPI_API_TOKEN }}
 ```
@@ -480,7 +480,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/release.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/release.yml@v0.6.3
     with:
       uv-version: "0.12.10"
 ```
@@ -496,7 +496,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/release.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/release.yml@v0.6.3
     with:
       python-version: "3.14"
 ```
@@ -512,7 +512,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/release.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/release.yml@v0.6.3
     with:
       os: "ubuntu-latest"
 ```
@@ -528,7 +528,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/release.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/release.yml@v0.6.3
     with:
       env: '{"FOO": "bar"}'
 ```
@@ -544,7 +544,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       submodules: false
 ```
@@ -561,7 +561,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       fetch-depth: 1
 ```
@@ -588,7 +588,7 @@ jobs:
     permissions:
       pull-requests: write
       contents: write
-    uses: MrThearMan/CI/.github/workflows/approve.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/approve.yml@v0.6.3
 ```
 
 This job can take a number of inputs via the [with]-keyword.
@@ -604,7 +604,7 @@ Default configuration:
 ```yaml
 jobs:
   approve:
-    uses: MrThearMan/CI/.github/workflows/approve.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/approve.yml@v0.6.3
     with:
       users: '["dependabot[bot]", "pre-commit-ci[bot]"]'
 ```
@@ -620,7 +620,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       submodules: false
 ```
@@ -637,9 +637,26 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       fetch-depth: 1
+```
+
+---
+
+#### `auto-merge`
+
+Should the approved pull request be set to rebase-merge automatically after successful tests?
+Set to `false` to only approve the pull request, for example, for stacked pull requests.
+
+Default configuration:
+
+```yaml
+jobs:
+  approve:
+    uses: MrThearMan/CI/.github/workflows/approve.yml@v0.6.3
+    with:
+      auto-merge: true
 ```
 
 ---
@@ -653,7 +670,7 @@ Default configuration:
 ```yaml
 jobs:
   test:
-    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.2
+    uses: MrThearMan/CI/.github/workflows/test-nox.yml@v0.6.3
     with:
       uv-cache-suffix: ""
 ```
@@ -726,7 +743,7 @@ Can be used to check if certain filetypes were changed in a pull request.
 jobs:
   <foo>:
     steps:
-      - uses: MrThearMan/CI/.github/actions/get-changed-filetypes@v0.6.2
+      - uses: MrThearMan/CI/.github/actions/get-changed-filetypes@v0.6.3
         id: changed
         with:
           filetypes: "py|yaml"

@@ -15,6 +15,10 @@ on:
         required: false
         type: number
         default: 1
+      auto-merge:
+        required: false
+        type: boolean
+        default: true
 
 jobs:
   approve:
@@ -33,14 +37,20 @@ jobs:
           submodules: ${{ inputs.submodules }}
           fetch-depth: ${{ inputs.fetch-depth }}
 
-      - name: "Approve a pull request and set to auto rebase-merge after successful tests"
+      - name: "Approve the pull request"
         run: |
           gh pr checkout "$PR_URL"
           if [ "$(gh pr status --json reviewDecision -q .currentBranch.reviewDecision)" != "APPROVED" ];
           then gh pr review --approve "$PR_URL"
           else echo "PR already approved.";
           fi
-          gh pr merge --auto --rebase "$PR_URL"
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: "Set the pull request to auto rebase-merge after successful tests"
+        if: inputs.auto-merge
+        run: gh pr merge --auto --rebase "$PR_URL"
         env:
           PR_URL: ${{ github.event.pull_request.html_url }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
