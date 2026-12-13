@@ -580,8 +580,8 @@ with the following job configuration.
 ```yaml
 name: Auto approve PRs
 
-on: 
-  pull_request_target:
+on:
+  pull_request:
 
 jobs:
   approve:
